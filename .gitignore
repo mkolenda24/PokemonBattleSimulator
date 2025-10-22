@@ -1,0 +1,53 @@
+# Pliki i foldery specyficzne dla Visual Studio
+# ==========================================
+
+# Folder konfiguracyjny Visual Studio (cache, intellisense itp.)
+.vs/
+
+# Pliki opcji użytkownika (stary format)
+*.suo
+*.user
+
+# Pliki stanu otwartych dokumentów
+*.sln.docstates
+
+# Foldery kompilacji (Build)
+[Dd]ebug/
+[Rr]elease/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+# Foldery kompilacji specyficzne dla platformy
+x64/
+x86/
+ARM/
+ARM64/
+
+# Pliki wynikowe kompilacji (programy, biblioteki)
+# ===============================================
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.ilk
+*.pdb
+*.exp
+*.map
+*.pch
+
+# Pliki tymczasowe i logi
+# ======================
+*.log
+*.tlog
+*.ipch/
+*.aps
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+
+# Pakiety NuGet
+# =================
+packages/
+*.nupkg
