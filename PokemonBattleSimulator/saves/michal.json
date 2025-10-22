@@ -1,0 +1,61 @@
+{
+    "password": "mama12",
+    "savedTeams": [
+        {
+            "pokemons": [
+                "Venusaur",
+                "Charizard",
+                "Tyranitar",
+                "Gengar",
+                "Metagross",
+                "Flygon"
+            ],
+            "teamName": "My Team 1"
+        },
+        {
+            "pokemons": [
+                "Metagross",
+                "Gengar",
+                "Tyranitar",
+                "Sceptile",
+                "Dragonite",
+                "Charizard"
+            ],
+            "teamName": "My Team 2"
+        },
+        {
+            "pokemons": [
+                "Alakazam",
+                "Blastoise",
+                "Charizard",
+                "Dragonite",
+                "Espeon",
+                "Flygon"
+            ],
+            "teamName": "My Team 3"
+        },
+        {
+            "pokemons": [
+                "Umbreon",
+                "Machamp",
+                "Metagross",
+                "Pikachu",
+                "Rhydon",
+                "Flygon"
+            ],
+            "teamName": "My Team 4"
+        },
+        {
+            "pokemons": [
+                "Sceptile",
+                "Snorlax",
+                "Gengar",
+                "Salamence",
+                "Gardevoir",
+                "Espeon"
+            ],
+            "teamName": "My Team 5"
+        }
+    ],
+    "username": "michal"
+}

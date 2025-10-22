@@ -1,0 +1,310 @@
+[
+  {
+    "name": "Alakazam",
+    "type": "Psychic",
+    "speed": 120,
+    "iconSelection": "Images/pokemon_icons/alakazam.png",
+    "iconBattleFront": "Images/pokemon_battle/alakazam_front.png",
+    "iconBattleBack": "Images/pokemon_battle/alakazam_back.png",
+    "attacks": [
+      { "name": "Psychic", "power": 90, "accuracy": 100, "type": "Psychic", "category": "Damaging", "priority": 0 },
+      { "name": "Shadow Ball", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Recover", "power": 0, "accuracy": 100, "type": "Normal", "category": "Status", "effect": "None", "priority": 0 },
+      { "name": "Calm Mind", "power": 0, "accuracy": 100, "type": "Psychic", "category": "Status", "effect": "None", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Blastoise",
+    "type": "Water",
+    "speed": 78,
+    "iconSelection": "Images/pokemon_icons/blastoise.png",
+    "iconBattleFront": "Images/pokemon_battle/blastoise_front.png",
+    "iconBattleBack": "Images/pokemon_battle/blastoise_back.png",
+    "attacks": [
+      { "name": "Hydro Pump", "power": 110, "accuracy": 80, "type": "Water", "category": "Damaging", "priority": 0 },
+      { "name": "Ice Beam", "power": 90, "accuracy": 100, "type": "Ice", "category": "Damaging", "priority": 0 },
+      { "name": "Bite", "power": 60, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Aqua Jet", "power": 40, "accuracy": 100, "type": "Water", "category": "Damaging", "priority": 1 }
+    ]
+  },
+  {
+    "name": "Charizard",
+    "type": "Fire",
+    "speed": 100,
+    "iconSelection": "Images/pokemon_icons/charizard.png",
+    "iconBattleFront": "Images/pokemon_battle/charizard_front.png",
+    "iconBattleBack": "Images/pokemon_battle/charizard_back.png",
+    "attacks": [
+      { "name": "Flamethrower", "power": 90, "accuracy": 100, "type": "Fire", "category": "Damaging", "priority": 0 },
+      { "name": "Fly", "power": 90, "accuracy": 95, "type": "Flying", "category": "Damaging", "priority": 0 },
+      { "name": "Will-O-Wisp", "power": 0, "accuracy": 85, "type": "Fire", "category": "Status", "effect": "Burned", "priority": 0 },
+      { "name": "Dragon Claw", "power": 80, "accuracy": 100, "type": "Dragon", "category": "Damaging", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Dragonite",
+    "type": "Dragon",
+    "speed": 80,
+    "iconSelection": "Images/pokemon_icons/dragonite.png",
+    "iconBattleFront": "Images/pokemon_battle/dragonite_front.png",
+    "iconBattleBack": "Images/pokemon_battle/dragonite_back.png",
+    "attacks": [
+      { "name": "Dragon Rush", "power": 100, "accuracy": 75, "type": "Dragon", "category": "Damaging", "priority": 0 },
+      { "name": "Fly", "power": 90, "accuracy": 95, "type": "Flying", "category": "Damaging", "priority": 0 },
+      { "name": "Thunder Punch", "power": 75, "accuracy": 100, "type": "Electric", "category": "Damaging", "priority": 0 },
+      { "name": "Hyper Beam", "power": 150, "accuracy": 90, "type": "Normal", "category": "Damaging", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Espeon",
+    "type": "Psychic",
+    "speed": 110,
+    "iconSelection": "Images/pokemon_icons/espeon.png",
+    "iconBattleFront": "Images/pokemon_battle/espeon_front.png",
+    "iconBattleBack": "Images/pokemon_battle/espeon_back.png",
+    "attacks": [
+      { "name": "Psychic", "power": 90, "accuracy": 100, "type": "Psychic", "category": "Damaging", "priority": 0 },
+      { "name": "Shadow Ball", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Morning Sun", "power": 0, "accuracy": 100, "type": "Normal", "category": "Status", "effect": "None", "priority": 0 },
+      { "name": "Swift", "power": 60, "accuracy": 100, "type": "Normal", "category": "Damaging", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Flareon",
+    "type": "Fire",
+    "speed": 65,
+    "iconSelection": "Images/pokemon_icons/flareon.png",
+    "iconBattleFront": "Images/pokemon_battle/flareon_front.png",
+    "iconBattleBack": "Images/pokemon_battle/flareon_back.png",
+    "attacks": [
+      { "name": "Flamethrower", "power": 90, "accuracy": 100, "type": "Fire", "category": "Damaging", "priority": 0 },
+      { "name": "Bite", "power": 60, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Quick Attack", "power": 40, "accuracy": 100, "type": "Normal", "category": "Damaging", "priority": 1 },
+      { "name": "Will-O-Wisp", "power": 0, "accuracy": 85, "type": "Fire", "category": "Status", "effect": "Burned", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Flygon",
+    "type": "Dragon",
+    "speed": 100,
+    "iconSelection": "Images/pokemon_icons/flygon.png",
+    "iconBattleFront": "Images/pokemon_battle/flygon_front.png",
+    "iconBattleBack": "Images/pokemon_battle/flygon_back.png",
+    "attacks": [
+      { "name": "Earthquake", "power": 100, "accuracy": 100, "type": "Ground", "category": "Damaging", "priority": 0 },
+      { "name": "Dragon Claw", "power": 80, "accuracy": 100, "type": "Dragon", "category": "Damaging", "priority": 0 },
+      { "name": "Crunch", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Fly", "power": 90, "accuracy": 95, "type": "Flying", "category": "Damaging", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Gardevoir",
+    "type": "Fairy",
+    "speed": 80,
+    "iconSelection": "Images/pokemon_icons/gardevoir.png",
+    "iconBattleFront": "Images/pokemon_battle/gardevoir_front.png",
+    "iconBattleBack": "Images/pokemon_battle/gardevoir_back.png",
+    "attacks": [
+      { "name": "Moonblast", "power": 95, "accuracy": 100, "type": "Fairy", "category": "Damaging", "priority": 0 },
+      { "name": "Psychic", "power": 90, "accuracy": 100, "type": "Psychic", "category": "Damaging", "priority": 0 },
+      { "name": "Shadow Ball", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Calm Mind", "power": 0, "accuracy": 100, "type": "Psychic", "category": "Status", "effect": "None", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Gengar",
+    "type": "Dark",
+    "speed": 110,
+    "iconSelection": "Images/pokemon_icons/gengar.png",
+    "iconBattleFront": "Images/pokemon_battle/gengar_front.png",
+    "iconBattleBack": "Images/pokemon_battle/gengar_back.png",
+    "attacks": [
+      { "name": "Shadow Ball", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Sludge Bomb", "power": 90, "accuracy": 100, "type": "Poison", "category": "Damaging", "priority": 0 },
+      { "name": "Thunderbolt", "power": 90, "accuracy": 100, "type": "Electric", "category": "Damaging", "priority": 0 },
+      { "name": "Will-O-Wisp", "power": 0, "accuracy": 85, "type": "Fire", "category": "Status", "effect": "Burned", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Gyarados",
+    "type": "Water",
+    "speed": 81,
+    "iconSelection": "Images/pokemon_icons/gyarados.png",
+    "iconBattleFront": "Images/pokemon_battle/gyarados_front.png",
+    "iconBattleBack": "Images/pokemon_battle/gyarados_back.png",
+    "attacks": [
+      { "name": "Hydro Pump", "power": 110, "accuracy": 80, "type": "Water", "category": "Damaging", "priority": 0 },
+      { "name": "Bite", "power": 60, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Ice Fang", "power": 65, "accuracy": 95, "type": "Ice", "category": "Damaging", "priority": 0 },
+      { "name": "Dragon Dance", "power": 0, "accuracy": 100, "type": "Dragon", "category": "Status", "effect": "None", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Jolteon",
+    "type": "Electric",
+    "speed": 130,
+    "iconSelection": "Images/pokemon_icons/jolteon.png",
+    "iconBattleFront": "Images/pokemon_battle/jolteon_front.png",
+    "iconBattleBack": "Images/pokemon_battle/jolteon_back.png",
+    "attacks": [
+      { "name": "Thunderbolt", "power": 90, "accuracy": 100, "type": "Electric", "category": "Damaging", "priority": 0 },
+      { "name": "Shadow Ball", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Quick Attack", "power": 40, "accuracy": 100, "type": "Normal", "category": "Damaging", "priority": 1 },
+      { "name": "Thunder Wave", "power": 0, "accuracy": 90, "type": "Electric", "category": "Status", "effect": "Paralyzed", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Machamp",
+    "type": "Fighting",
+    "speed": 55,
+    "iconSelection": "Images/pokemon_icons/machamp.png",
+    "iconBattleFront": "Images/pokemon_battle/machamp_front.png",
+    "iconBattleBack": "Images/pokemon_battle/machamp_back.png",
+    "attacks": [
+      { "name": "Dynamic Punch", "power": 100, "accuracy": 50, "type": "Fighting", "category": "Damaging", "priority": 0 },
+      { "name": "Cross Chop", "power": 100, "accuracy": 80, "type": "Fighting", "category": "Damaging", "priority": 0 },
+      { "name": "Stone Edge", "power": 100, "accuracy": 80, "type": "Rock", "category": "Damaging", "priority": 0 },
+      { "name": "Bulk Up", "power": 0, "accuracy": 100, "type": "Fighting", "category": "Status", "effect": "None", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Metagross",
+    "type": "Steel",
+    "speed": 70,
+    "iconSelection": "Images/pokemon_icons/metagross.png",
+    "iconBattleFront": "Images/pokemon_battle/metagross_front.png",
+    "iconBattleBack": "Images/pokemon_battle/metagross_back.png",
+    "attacks": [
+      { "name": "Meteor Mash", "power": 90, "accuracy": 90, "type": "Steel", "category": "Damaging", "priority": 0 },
+      { "name": "Zen Headbutt", "power": 80, "accuracy": 90, "type": "Psychic", "category": "Damaging", "priority": 0 },
+      { "name": "Earthquake", "power": 100, "accuracy": 100, "type": "Ground", "category": "Damaging", "priority": 0 },
+      { "name": "Bullet Punch", "power": 40, "accuracy": 100, "type": "Steel", "category": "Damaging", "priority": 1 }
+    ]
+  },
+  {
+    "name": "Pikachu",
+    "type": "Electric",
+    "speed": 90,
+    "iconSelection": "Images/pokemon_icons/pikachu.png",
+    "iconBattleFront": "Images/pokemon_battle/pikachu_front.png",
+    "iconBattleBack": "Images/pokemon_battle/pikachu_back.png",
+    "attacks": [
+      { "name": "Thunderbolt", "power": 90, "accuracy": 100, "type": "Electric", "category": "Damaging", "priority": 0 },
+      { "name": "Quick Attack", "power": 40, "accuracy": 100, "type": "Normal", "category": "Damaging", "priority": 1 },
+      { "name": "Iron Tail", "power": 100, "accuracy": 75, "type": "Steel", "category": "Damaging", "priority": 0 },
+      { "name": "Thunder Wave", "power": 0, "accuracy": 90, "type": "Electric", "category": "Status", "effect": "Paralyzed", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Rhydon",
+    "type": "Rock",
+    "speed": 40,
+    "iconSelection": "Images/pokemon_icons/rhydon.png",
+    "iconBattleFront": "Images/pokemon_battle/rhydon_front.png",
+    "iconBattleBack": "Images/pokemon_battle/rhydon_back.png",
+    "attacks": [
+      { "name": "Earthquake", "power": 100, "accuracy": 100, "type": "Ground", "category": "Damaging", "priority": 0 },
+      { "name": "Stone Edge", "power": 100, "accuracy": 80, "type": "Rock", "category": "Damaging", "priority": 0 },
+      { "name": "Megahorn", "power": 120, "accuracy": 85, "type": "Bug", "category": "Damaging", "priority": 0 },
+      { "name": "Hammer Arm", "power": 100, "accuracy": 90, "type": "Fighting", "category": "Damaging", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Salamence",
+    "type": "Dragon",
+    "speed": 100,
+    "iconSelection": "Images/pokemon_icons/salamence.png",
+    "iconBattleFront": "Images/pokemon_battle/salamence_front.png",
+    "iconBattleBack": "Images/pokemon_battle/salamence_back.png",
+    "attacks": [
+      { "name": "Dragon Claw", "power": 80, "accuracy": 100, "type": "Dragon", "category": "Damaging", "priority": 0 },
+      { "name": "Fly", "power": 90, "accuracy": 95, "type": "Flying", "category": "Damaging", "priority": 0 },
+      { "name": "Flamethrower", "power": 90, "accuracy": 100, "type": "Fire", "category": "Damaging", "priority": 0 },
+      { "name": "Crunch", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Sceptile",
+    "type": "Grass",
+    "speed": 120,
+    "iconSelection": "Images/pokemon_icons/sceptile.png",
+    "iconBattleFront": "Images/pokemon_battle/sceptile_front.png",
+    "iconBattleBack": "Images/pokemon_battle/sceptile_back.png",
+    "attacks": [
+      { "name": "Leaf Blade", "power": 90, "accuracy": 100, "type": "Grass", "category": "Damaging", "priority": 0 },
+      { "name": "Dragon Claw", "power": 80, "accuracy": 100, "type": "Dragon", "category": "Damaging", "priority": 0 },
+      { "name": "Quick Attack", "power": 40, "accuracy": 100, "type": "Normal", "category": "Damaging", "priority": 1 },
+      { "name": "Detect", "power": 0, "accuracy": 100, "type": "Fighting", "category": "Status", "effect": "None", "priority": 4 }
+    ]
+  },
+  {
+    "name": "Snorlax",
+    "type": "Normal",
+    "speed": 30,
+    "iconSelection": "Images/pokemon_icons/snorlax.png",
+    "iconBattleFront": "Images/pokemon_battle/snorlax_front.png",
+    "iconBattleBack": "Images/pokemon_battle/snorlax_back.png",
+    "attacks": [
+      { "name": "Body Slam", "power": 85, "accuracy": 100, "type": "Normal", "category": "Damaging", "priority": 0 },
+      { "name": "Rest", "power": 0, "accuracy": 100, "type": "Psychic", "category": "Status", "effect": "None", "priority": 0 },
+      { "name": "Crunch", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Earthquake", "power": 100, "accuracy": 100, "type": "Ground", "category": "Damaging", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Tyranitar",
+    "type": "Dark",
+    "speed": 61,
+    "iconSelection": "Images/pokemon_icons/tyranitar.png",
+    "iconBattleFront": "Images/pokemon_battle/tyranitar_front.png",
+    "iconBattleBack": "Images/pokemon_battle/tyranitar_back.png",
+    "attacks": [
+      { "name": "Crunch", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Stone Edge", "power": 100, "accuracy": 80, "type": "Rock", "category": "Damaging", "priority": 0 },
+      { "name": "Earthquake", "power": 100, "accuracy": 100, "type": "Ground", "category": "Damaging", "priority": 0 },
+      { "name": "Thunderbolt", "power": 90, "accuracy": 100, "type": "Electric", "category": "Damaging", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Umbreon",
+    "type": "Dark",
+    "speed": 65,
+    "iconSelection": "Images/pokemon_icons/umbreon.png",
+    "iconBattleFront": "Images/pokemon_battle/umbreon_front.png",
+    "iconBattleBack": "Images/pokemon_battle/umbreon_back.png",
+    "attacks": [
+      { "name": "Foul Play", "power": 95, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 },
+      { "name": "Moonlight", "power": 0, "accuracy": 100, "type": "Fairy", "category": "Status", "effect": "None", "priority": 0 },
+      { "name": "Quick Attack", "power": 40, "accuracy": 100, "type": "Normal", "category": "Damaging", "priority": 1 },
+      { "name": "Shadow Ball", "power": 80, "accuracy": 100, "type": "Dark", "category": "Damaging", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Vaporeon",
+    "type": "Water",
+    "speed": 65,
+    "iconSelection": "Images/pokemon_icons/vaporeon.png",
+    "iconBattleFront": "Images/pokemon_battle/vaporeon_front.png",
+    "iconBattleBack": "Images/pokemon_battle/vaporeon_back.png",
+    "attacks": [
+      { "name": "Hydro Pump", "power": 110, "accuracy": 80, "type": "Water", "category": "Damaging", "priority": 0 },
+      { "name": "Ice Beam", "power": 90, "accuracy": 100, "type": "Ice", "category": "Damaging", "priority": 0 },
+      { "name": "Quick Attack", "power": 40, "accuracy": 100, "type": "Normal", "category": "Damaging", "priority": 1 },
+      { "name": "Acid Armor", "power": 0, "accuracy": 100, "type": "Poison", "category": "Status", "effect": "None", "priority": 0 }
+    ]
+  },
+  {
+    "name": "Venusaur",
+    "type": "Grass",
+    "speed": 80,
+    "iconSelection": "Images/pokemon_icons/venusaur.png",
+    "iconBattleFront": "Images/pokemon_battle/venusaur_front.png",
+    "iconBattleBack": "Images/pokemon_battle/venusaur_back.png",
+    "attacks": [
+      { "name": "Solar Beam", "power": 120, "accuracy": 100, "type": "Grass", "category": "Damaging", "priority": 0 },
+      { "name": "Sludge Bomb", "power": 90, "accuracy": 100, "type": "Poison", "category": "Damaging", "priority": 0 },
+      { "name": "Earthquake", "power": 100, "accuracy": 100, "type": "Ground", "category": "Damaging", "priority": 0 },
+      { "name": "Poison Powder", "power": 0, "accuracy": 75, "type": "Poison", "category": "Status", "effect": "Poisoned", "priority": 0 }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+    "password": "123456",
+    "savedTeams": [
+        {
+            "pokemons": [
+                "Alakazam",
+                "Charizard",
+                "Tyranitar",
+                "Umbreon",
+                "Snorlax",
+                "Sceptile"
+            ],
+            "teamName": "My Team 1"
+        }
+    ],
+    "username": "tomaszewski"
+}
